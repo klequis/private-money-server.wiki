@@ -26,6 +26,7 @@ The following must happen to move this data to the transactions collection
 The following mus happen
 **negative value in amount column**
 - The value goes in transactions.debit and a zero is put in transactions.credit
+
 **positive value in the amount column**
 - The value goes in the credit column and a zero goes in transactions.debit
 
