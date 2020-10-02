@@ -3,8 +3,16 @@
 if fidleName === 'amount'
 
 if hasCreditDebitField === true
-  creditValue = 
-  debitValue =
+  creditValue = // get from doc using colMap
+  debitValue = // get from doc using colMap
+
+
+if creditValue === (0 || '') && debitValue === (0 || '')
+  // That's an error. Not sure how that would impact rest of data
+  // transformation so throw an error
+if creditValue !== (0 || '') && debitValue !== (0 || '')
+  // Also error as above
+
 
 let finalValue
 
