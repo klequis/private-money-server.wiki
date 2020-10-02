@@ -16,6 +16,12 @@ The following must happen to move this data to the transactions collection
 *Note:* I have not yet seen a case that had separate debit & credit columns where debits were negative and credits were positive.
 
 ## Some source files have a single amount field that contains debits and credits in the same column
+
+| description | amount |
+| ----------- | ------ |
+| Grocery Store | 30 |
+| Store Refund | -50 |
+
 The following mus happen
 **negative value in amount column**
 - The value goes in transactions.debit and a zero is put in transactions.credit
