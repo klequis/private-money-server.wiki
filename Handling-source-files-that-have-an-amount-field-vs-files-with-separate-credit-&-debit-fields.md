@@ -19,8 +19,8 @@ The following must happen to move this data to the transactions collection
 
 | description | amount |
 | ----------- | ------ |
-| Grocery Store | 30 |
-| Store Refund | -50 |
+| Grocery Store | -30 |
+| Store Refund | 50 |
 
 The following mus happen
 **negative value in amount column**
