@@ -9,6 +9,7 @@ The following must happen to move this data to the transactions collection
 **debit**
 - A debit must be made negative before put into the debit column
 - A zero must be placed in the credit column
+
 *credit*
 - A credit must be made positive before put into the credit column
 - A zero must be placed in the debit column
