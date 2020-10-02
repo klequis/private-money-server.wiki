@@ -1,3 +1,31 @@
+```
+
+if fidleName === 'amount'
+
+if hasCreditDebitField === true
+  creditValue = 
+  debitValue =
+
+let finalValue
+
+// is it a debit
+if creditValue === (0 || '') && debitValue !== (0 || '')
+  // it is a debit
+  if debitValue > 0
+    debitValue = debitValue * -1
+    finalValue = debitValue
+
+// is it a credit
+if debitValue === (0 || '') && creditValue !== (0 || '')
+  if creditValue < 0
+    creditValue = creditValue * -1
+    finalValue = creditValue
+
+
+
+
+```
+
 ## Some source files have a structure with credit & debit fields
 
 | description | debit | credit |
