@@ -1,3 +1,17 @@
+## Some source files have a structure with credit & debit fields
+
+| description | debit | credit |
+| ----------- | ------ | ----- |
+| Grocery Store | 30 |  |
+| Store Refund | | -50 |
+
+### The following must happen
+- Determine if the row is a credit or debit by checking the values in both fields
+  - if credit === (0 || '') it is a debit
+  - if debit === (0 || '') it is a credit
+- Return the value from credit or debit that is not (0 || '')
+
+### Pseudo Code
 ```
 
 if fidleName === 'amount'
@@ -34,7 +48,7 @@ if debitValue === (0 || '') && creditValue !== (0 || '')
 
 ```
 
-## Some source files have a structure with credit & debit fields
+## older. keep for now
 
 | description | debit | credit |
 | ----------- | ------ | ----- |
