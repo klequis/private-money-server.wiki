@@ -23,11 +23,12 @@ The following must happen to move this data to the transactions collection
 | Grocery Store | -30 |
 | Store Refund | 50 |
 
-The following mus happen
-**negative value in amount column**
+The following must happen
+
+**If a negative value in amount column**
 - The value goes in transactions.debit and a zero is put in transactions.credit
 
-**positive value in the amount column**
+**If a positive value in the amount column**
 - The value goes in the credit column and a zero goes in transactions.debit
 
 *Note:* I have not seen a case that had a single amount field and credits were negative and debits positive.
